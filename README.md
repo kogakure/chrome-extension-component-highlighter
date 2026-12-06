@@ -1,5 +1,12 @@
 # Component Highlighter Chrome Extension
 
+> [!IMPORTANT]
+> **This repository is archived. The extension moved to [kogakure/component-highlighter-browser-extension](https://github.com/kogakure/component-highlighter-browser-extension).**
+>
+> Version 2.0 is a rewrite for Chrome and Firefox. Install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/component-highlighter/ekbddfmlknbbgegekjfkdkmeejdcelid); Firefox Add-ons: coming soon. Issues and pull requests go to the new repository.
+>
+> The rest of this README describes version 1.2.0.
+
 ![](./images/preview.png)
 
 Chrome extension to highlight HTML elements on any page by matching a configurable data-attribute. Works in all Chromium-based browsers: Chrome, Brave, Arc, Edge, Opera.
