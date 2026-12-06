@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **This repository is archived. The extension moved to [kogakure/component-highlighter-browser-extension](https://github.com/kogakure/component-highlighter-browser-extension).**
 >
-> Version 2.0 is a rewrite for Chrome and Firefox. Install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/component-highlighter/ekbddfmlknbbgegekjfkdkmeejdcelid); Firefox Add-ons: coming soon. Issues and pull requests go to the new repository.
+> Version 2.0 is a rewrite for Chrome and Firefox. Install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/component-highlighter/ekbddfmlknbbgegekjfkdkmeejdcelid), Firefox from [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/component-highlighter/). Issues and pull requests go to the new repository.
 >
 > The rest of this README describes version 1.2.0.
 
